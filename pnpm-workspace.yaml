@@ -48,3 +48,4 @@ overrides:
   "image-size": "^2.0.3"
 patchedDependencies:
   '@expo/cli@54.0.28': patches/@expo__cli@54.0.28.patch
+  metro@0.83.3: patches/metro@0.83.3.patch

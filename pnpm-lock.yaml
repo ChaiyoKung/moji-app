@@ -50,6 +50,7 @@ overrides:
 
 patchedDependencies:
   '@expo/cli@54.0.28': 35701c5fb92f8183725eafad45e32e138288bb5c54315db06f0f8600196234eb
+  metro@0.83.3: e4099cfb382583a9a7ca0b5c2cac9da5b12b70bda3dfd183a19a83d54aeba5fa
 
 importers:
 
@@ -7573,7 +7574,7 @@ snapshots:
 
   '@expo/metro@54.2.0(supports-color@8.1.1)':
     dependencies:
-      metro: 0.83.3(supports-color@8.1.1)
+      metro: 0.83.3(patch_hash=e4099cfb382583a9a7ca0b5c2cac9da5b12b70bda3dfd183a19a83d54aeba5fa)(supports-color@8.1.1)
       metro-babel-transformer: 0.83.3(supports-color@8.1.1)
       metro-cache: 0.83.3(supports-color@8.1.1)
       metro-cache-key: 0.83.3
@@ -8715,7 +8716,7 @@ snapshots:
       '@react-native/dev-middleware': 0.81.5(supports-color@8.1.1)
       debug: 4.4.3(supports-color@8.1.1)
       invariant: 2.2.4
-      metro: 0.83.3(supports-color@8.1.1)
+      metro: 0.83.3(patch_hash=e4099cfb382583a9a7ca0b5c2cac9da5b12b70bda3dfd183a19a83d54aeba5fa)(supports-color@8.1.1)
       metro-config: 0.83.3(supports-color@8.1.1)
       metro-core: 0.83.3
       semver: 7.8.5
@@ -12098,7 +12099,7 @@ snapshots:
       connect: 3.7.0(supports-color@8.1.1)
       flow-enums-runtime: 0.0.6
       jest-validate: 29.7.0
-      metro: 0.83.3(supports-color@8.1.1)
+      metro: 0.83.3(patch_hash=e4099cfb382583a9a7ca0b5c2cac9da5b12b70bda3dfd183a19a83d54aeba5fa)(supports-color@8.1.1)
       metro-cache: 0.83.3(supports-color@8.1.1)
       metro-core: 0.83.3
       metro-runtime: 0.83.3
@@ -12186,7 +12187,7 @@ snapshots:
       '@babel/parser': 7.28.5
       '@babel/types': 7.28.5
       flow-enums-runtime: 0.0.6
-      metro: 0.83.3(supports-color@8.1.1)
+      metro: 0.83.3(patch_hash=e4099cfb382583a9a7ca0b5c2cac9da5b12b70bda3dfd183a19a83d54aeba5fa)(supports-color@8.1.1)
       metro-babel-transformer: 0.83.3(supports-color@8.1.1)
       metro-cache: 0.83.3(supports-color@8.1.1)
       metro-cache-key: 0.83.3
@@ -12199,7 +12200,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  metro@0.83.3(supports-color@8.1.1):
+  metro@0.83.3(patch_hash=e4099cfb382583a9a7ca0b5c2cac9da5b12b70bda3dfd183a19a83d54aeba5fa)(supports-color@8.1.1):
     dependencies:
       '@babel/code-frame': 7.27.1
       '@babel/core': 7.29.13(supports-color@8.1.1)
