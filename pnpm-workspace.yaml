@@ -4,7 +4,7 @@ minimumReleaseAgeExclude:
   - baseline-browser-mapping@2.10.41
 nodeLinker: hoisted
 overrides:
-  "tar": "^7.5.21"
+  "tar": "^8.0.2"
   "shell-quote": "^1.9.0"
   "basic-ftp": "^6.2.4"
   "@xmldom/xmldom": "^0.8.15"
@@ -44,3 +44,8 @@ overrides:
   "uuid@7": "^11.1.1"
   "glob@13": "^14.0.2"
   "minimatch@10": "^11.0.1"
+  "cross-spawn@7": "^7.1.2"
+  "image-size": "^2.0.3"
+patchedDependencies:
+  '@expo/cli@54.0.28': patches/@expo__cli@54.0.28.patch
+  metro@0.83.3: patches/metro@0.83.3.patch
