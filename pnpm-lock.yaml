@@ -48,6 +48,9 @@ overrides:
   cross-spawn@7: ^7.1.2
   image-size: ^2.0.3
 
+patchedDependencies:
+  '@expo/cli@54.0.28': 35701c5fb92f8183725eafad45e32e138288bb5c54315db06f0f8600196234eb
+
 importers:
 
   .:
@@ -7295,7 +7298,7 @@ snapshots:
 
   '@expo-google-fonts/prompt@0.4.1': {}
 
-  '@expo/cli@54.0.28(expo-router@6.0.24)(expo@54.0.38)(react-native@0.81.5(@babel/core@7.29.13(supports-color@8.1.1))(@types/react@19.1.17)(react@19.1.0)(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@expo/cli@54.0.28(patch_hash=35701c5fb92f8183725eafad45e32e138288bb5c54315db06f0f8600196234eb)(expo-router@6.0.24)(expo@54.0.38)(react-native@0.81.5(@babel/core@7.29.13(supports-color@8.1.1))(@types/react@19.1.17)(react@19.1.0)(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@0no-co/graphql.web': 1.2.0
       '@expo/code-signing-certificates': 0.0.6
@@ -7581,7 +7584,7 @@ snapshots:
       metro-resolver: 0.83.3
       metro-runtime: 0.83.3
       metro-source-map: 0.83.3(supports-color@8.1.1)
-      metro-symbolicate: 0.83.3
+      metro-symbolicate: 0.83.3(supports-color@8.1.1)
       metro-transform-plugins: 0.83.3(supports-color@8.1.1)
       metro-transform-worker: 0.83.3(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -10714,7 +10717,7 @@ snapshots:
   expo@54.0.38(@babel/core@7.29.13(supports-color@8.1.1))(@expo/metro-runtime@6.1.2)(expo-router@6.0.24)(react-native@0.81.5(@babel/core@7.29.13(supports-color@8.1.1))(@types/react@19.1.17)(react@19.1.0)(supports-color@8.1.1))(react@19.1.0)(supports-color@8.1.1):
     dependencies:
       '@babel/runtime': 7.28.4
-      '@expo/cli': 54.0.28(expo-router@6.0.24)(expo@54.0.38)(react-native@0.81.5(@babel/core@7.29.13(supports-color@8.1.1))(@types/react@19.1.17)(react@19.1.0)(supports-color@8.1.1))(supports-color@8.1.1)
+      '@expo/cli': 54.0.28(patch_hash=35701c5fb92f8183725eafad45e32e138288bb5c54315db06f0f8600196234eb)(expo-router@6.0.24)(expo@54.0.38)(react-native@0.81.5(@babel/core@7.29.13(supports-color@8.1.1))(@types/react@19.1.17)(react@19.1.0)(supports-color@8.1.1))(supports-color@8.1.1)
       '@expo/config': 12.0.14(supports-color@8.1.1)
       '@expo/config-plugins': 54.0.6(supports-color@8.1.1)
       '@expo/devtools': 0.1.8(react-native@0.81.5(@babel/core@7.29.13(supports-color@8.1.1))(@types/react@19.1.17)(react@19.1.0)(supports-color@8.1.1))(react@19.1.0)
@@ -12146,7 +12149,7 @@ snapshots:
       '@babel/types': 7.28.5
       flow-enums-runtime: 0.0.6
       invariant: 2.2.4
-      metro-symbolicate: 0.83.3
+      metro-symbolicate: 0.83.3(supports-color@8.1.1)
       nullthrows: 1.1.1
       ob1: 0.83.3
       source-map: 0.5.7
@@ -12154,7 +12157,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  metro-symbolicate@0.83.3:
+  metro-symbolicate@0.83.3(supports-color@8.1.1):
     dependencies:
       flow-enums-runtime: 0.0.6
       invariant: 2.2.4
@@ -12162,6 +12165,8 @@ snapshots:
       nullthrows: 1.1.1
       source-map: 0.5.7
       vlq: 1.0.1
+    transitivePeerDependencies:
+      - supports-color
 
   metro-transform-plugins@0.83.3(supports-color@8.1.1):
     dependencies:
@@ -12226,7 +12231,7 @@ snapshots:
       metro-resolver: 0.83.3
       metro-runtime: 0.83.3
       metro-source-map: 0.83.3(supports-color@8.1.1)
-      metro-symbolicate: 0.83.3
+      metro-symbolicate: 0.83.3(supports-color@8.1.1)
       metro-transform-plugins: 0.83.3(supports-color@8.1.1)
       metro-transform-worker: 0.83.3(supports-color@8.1.1)
       mime-types: 2.1.35
