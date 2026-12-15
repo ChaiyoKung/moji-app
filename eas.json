@@ -12,6 +12,7 @@
       "distribution": "internal"
     },
     "production": {
+      "pnpm": "12.18.0",
       "autoIncrement": true,
       "android": {
         "buildType": "apk"
