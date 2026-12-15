@@ -44,3 +44,4 @@ overrides:
   "uuid@7": "^11.1.1"
   "glob@13": "^14.0.2"
   "minimatch@10": "^11.0.1"
+  "cross-spawn@7": "^7.1.2"
